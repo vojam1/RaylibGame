@@ -1,5 +1,4 @@
-# Getting started
-A simple shoot 'em up made with C++ and raylib using the ECS design pattern.
+A 2.5D shoot 'em up game, made using an ECS-based game engine written in C++, and the raylib graphics library.
 
 ![image](https://github.com/user-attachments/assets/54c6ddf4-486e-4664-8c20-282cdda297d3)
 
